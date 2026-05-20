@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.menu{
+    display: flex;
+    flex-direction:row-reverse;
+    background-color: #FFFFFF;
+   text-decoration: none;
+   border-radius: 20px;
+   margin: 100px;
+  
+    
+}
+.register{
+    width: 40%;
+   border-radius: 20px 0 0 20px;
+   padding-left: 200px;
+   height: 40%;
+   
+}
+.container{
+    margin: 20px;
+   
+}
+.or{
+    margin-left: 45px;
+}
+.p{
+    padding: 10px;
+    border-radius: 0px 10px;
+     border: 1px solid  rgb(83, 81, 167)
+}
+.p:hover{
+  padding: 10px;
+   background-color: #000;
+    border-radius: 10px 10px;
+     text-decoration: none;
+     border: 1px solid  rgb(83, 81, 167)
+}
+.SIGN {
+      margin-left: 40px;
+     background-color: #c7c700;
+    height: 25px;
+   width: 90px;
+   color: #000;
+   padding: 5px;
+   text-decoration: none;
+   border: 1px solid rgb(24, 22, 22);
+}
+.welcome{
+     width: 50%;
+    border-radius: 20px 90px 90px 20px; 
+    background-color: #082030;
+    color: #FFFFFF;
+   padding-top: 100px;
+  text-align: center;
+
+  
+    
+   
+    
+    
+}
+.entrer{ 
+     background-color: #082030;
+     border:  1px solid white;
+    color: azure;
+   height: 25px;
+   width: 90px;
+  
+}
+.body{
+   background: linear-gradient(to right, #0b5963, #c7c700);
+}
+.couleur{
+    background-color: rgb(194, 199, 199);
+    padding: 10px;
+   height: 5px;
+}
